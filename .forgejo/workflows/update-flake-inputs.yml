@@ -32,4 +32,6 @@ jobs:
           pr-title: "flake: updates"
           pr-body: "`flake.lock` updates"
           pr-assignee: akotro
+          pr-automerge: "true"
+          pr-merge-style: rebase
           pr-condition-cmd: "git log origin/main..HEAD --oneline"
